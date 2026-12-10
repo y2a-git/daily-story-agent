@@ -9,7 +9,7 @@ A beginner-friendly app that writes a fresh **English short story** with a **cus
    - **Windows users:** Check **"Add python.exe to PATH"** on the first installer screen.
 2. **An OpenAI API key** with billing/credits enabled:
    - Create one at [platform.openai.com](https://platform.openai.com/).
-   - Each story + illustration uses your own API key and costs only a few cents per run.
+   - Each story + illustration uses your own API key and incurs provider charges that vary by model and usage.
 
 ---
 
@@ -41,4 +41,6 @@ Stories and images are saved locally inside the `stories/` folder so you can re-
 - **Browser didn't open automatically:** Look at the terminal window for a link like `http://localhost:8501` and open it in Chrome, Safari, Edge, or Firefox.
 
 ## Privacy & Safety Note
-- Your API key is stored only on your own computer in `.env` (which is ignored by Git). Never share your `.env` file or API key with anyone.
+- Your API key is stored only on your own computer in `.env` (keep this file out of version control). Never share your `.env` file or API key with anyone.
+
+Story prompts are sent to the configured AI provider. Review generated stories and illustrations before sharing them with children. Python, internet access and API billing are required.
